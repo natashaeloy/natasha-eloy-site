@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Natasha Eloy</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1a001f, #330033, #000000);
+    color: white;
+    text-align: center;
+}
+
+/* HEADER */
+header {
+    padding: 60px 20px;
+    position: relative;
+}
+
+/* NOME COM GLITTER */
+h1 {
+    font-size: 70px;
+    margin: 0;
+    background: linear-gradient(90deg, #ff4da6, #ffffff, #ff99cc, #ff4da6);
+    background-size: 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: glitter 3s linear infinite;
+}
+
+@keyframes glitter {
+    0% { background-position: 0%; }
+    100% { background-position: 300%; }
+}
+
+h2 {
+    color: #ff99cc;
+}
+
+/* CONTAINER */
+.container {
+    padding: 30px;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* CARD */
+.card {
+    background: rgba(0,0,0,0.7);
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0 0 25px #ff4da6;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* BORBOLETA */
+.borboleta {
+    position: fixed;
+    width: 80px;
+    top: 60%;
+    left: -100px;
+    animation: voar 12s linear infinite;
+}
+
+@keyframes voar {
+    0% { left: -100px; top: 60%; transform: rotate(0deg); }
+    25% { top: 50%; transform: rotate(10deg); }
+    50% { top: 65%; transform: rotate(-10deg); }
+    75% { top: 55%; transform: rotate(10deg); }
+    100% { left: 110%; top: 60%; transform: rotate(0deg); }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- BORBOLETA -->
+<img src="borboleta.png" class="borboleta">
+
+<header>
+    <h1>Natasha Eloy</h1>
+    <h2>Módulo 1 - Tecnólogo em Análise e Desenvolvimento de Sistemas</h2>
+    <p>Rede Doctum</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<p><strong>Minha Jornada (ou melhor: minha evolução mesmo 😌💅)</strong></p>
+
+<p>
+No começo? Um caos. Um desafio daqueles de fazer a gente pensar 
+“onde eu fui me meter?” 🤡  
+Mas adivinha? Eu fui lá e peguei o ritmo mesmo assim.  
+Agora tô aqui, batendo minhas metas e evoluindo — porque desistir não combina comigo 💁‍♀️✨
+</p>
+
+<p>
+Tô LOUCA pra passar pro segundo nível 🚀  
+Mexer com aplicativos, brincar com Python 🐍 e até fuçar no CMD  
+(que antes parecia coisa de hacker 😂 kkkkk)  
+tá sendo simplesmente viciante.
+</p>
+
+<p>
+E o melhor? Eu tô ficando boa nisso… e nem é opinião, é fato 😌🔥  
+Resumo final: tô evoluindo, tô aprendendo e tô indo longe.
+</p>
+
+<p>
+E se alguém duvidar… eu só digo uma coisa: <strong>EU CONSIGO 😌🔥</strong>
+</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
